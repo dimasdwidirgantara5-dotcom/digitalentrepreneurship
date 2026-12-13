@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="DAPURIN - Satu Tempat, Banyak Pilihan Rasa. Silakan masuk atau daftar akun untuk mengakses menu DAPURIN."
+    />
+    <title>Masuk / Daftar — DAPURIN</title>
+
+    <!-- Google Fonts: Poppins & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheet Utama -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/extra.css" />
+  </head>
+  <body>
+    <!-- HEADER TANPA MENU -->
+    <header class="site-header">
+      <div class="container navbar">
+        <div class="brand" aria-label="DAPURIN">
+          <img class="brand-logo" src="assets/images/logo.svg" alt="" width="42" height="42" />
+          <span class="brand-text">
+            DAPURIN
+            <small>Kuliner Nusantara Modern</small>
+          </span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="auth-section">
+        <div class="container auth-wrap">
+          <div class="auth-card">
+            <img class="auth-logo" src="assets/images/logo.svg" alt="" width="64" height="64" />
+            <h1 id="auth-title">Masuk ke DAPURIN</h1>
+            <p class="auth-sub">Silakan masuk terlebih dahulu untuk melihat menu dan memesan.</p>
+            <div class="auth-tabs" role="tablist">
+              <button type="button" class="is-active" data-tab="login" role="tab">Masuk</button>
+              <button type="button" data-tab="register" role="tab">Buat Akun</button>
+              <button type="button" data-tab="forgot" role="tab">Lupa Password</button>
+            </div>
+            <p id="auth-msg" class="auth-msg" role="alert" hidden></p>
+
+            <form id="form-login" class="auth-form" data-panel="login" novalidate>
+              <div class="field"><label for="l-email">Email</label><input id="l-email" type="email" autocomplete="email" required /></div>
+              <div class="field"><label for="l-pass">Kata sandi</label><input id="l-pass" type="password" autocomplete="current-password" required /></div>
+              <button class="btn btn-primary btn-block" type="submit">Masuk</button>
+              <button type="button" class="link-btn" data-tab="forgot">Lupa kata sandi?</button>
+            </form>
+
+            <form id="form-register" class="auth-form" data-panel="register" novalidate hidden>
+              <div class="field"><label for="r-name">Nama lengkap</label><input id="r-name" type="text" autocomplete="name" required /></div>
+              <div class="field"><label for="r-email">Email</label><input id="r-email" type="email" autocomplete="email" required /></div>
+              <div class="field"><label for="r-phone">No. WhatsApp</label><input id="r-phone" type="tel" inputmode="numeric" placeholder="08xxxxxxxxxx" required /></div>
+              <div class="field"><label for="r-pass">Kata sandi (min. 6 karakter)</label><input id="r-pass" type="password" autocomplete="new-password" required /></div>
+              <div class="field"><label for="r-pass2">Ulangi kata sandi</label><input id="r-pass2" type="password" autocomplete="new-password" required /></div>
+              <button class="btn btn-primary btn-block" type="submit">Buat Akun</button>
+            </form>
+
+            <form id="form-forgot" class="auth-form" data-panel="forgot" novalidate hidden>
+              <p class="auth-sub">Masukkan email dan nomor WhatsApp yang terdaftar, lalu buat kata sandi baru.</p>
+              <div class="field"><label for="f-email">Email</label><input id="f-email" type="email" required /></div>
+              <div class="field"><label for="f-phone">No. WhatsApp terdaftar</label><input id="f-phone" type="tel" inputmode="numeric" required /></div>
+              <div class="field"><label for="f-pass">Kata sandi baru (min. 6 karakter)</label><input id="f-pass" type="password" autocomplete="new-password" required /></div>
+              <button class="btn btn-primary btn-block" type="submit">Atur Ulang Kata Sandi</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER TANPA LINK MENU -->
+    <footer class="site-footer">
+      <div class="container footer-top">
+        <div class="footer-brand">
+          <div class="brand" aria-label="DAPURIN">
+            <img class="brand-logo" src="assets/images/logo.svg" alt="" width="42" height="42" />
+            <span class="brand-text">
+              DAPURIN
+              <small>Satu Tempat, Banyak Pilihan Rasa</small>
+            </span>
+          </div>
+          <p>
+            E-commerce kuliner modern dengan spesialisasi Nasi Bakar wangi
+            rempah, Rice Bowl praktis, dan minuman segar rumahan.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Kontak &amp; Outlet</h4>
+          <address>
+            <p><strong>DAPURIN Kitchen</strong><br />Jl. Raya Muchtar No. 94, Sawangan, Kota Depok, Jawa Barat 16517</p>
+            <p>Buka setiap hari:<br />09.00 - 21.00 WIB</p>
+            <p>WhatsApp: <a href="https://wa.me/6281234567890">+62 812-3456-7890</a></p>
+          </address>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>© <span class="js-year">2026</span> DAPURIN. Hak cipta dilindungi undang-undang.</p>
+      </div>
+    </footer>
+
+    <!-- Script Data & Inti -->
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/store.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/auth.js"></script>
+  </body>
+</html>
