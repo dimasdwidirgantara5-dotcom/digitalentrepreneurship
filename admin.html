@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Admin — DAPURIN</title>
+<link rel="stylesheet" href="assets/css/style.css" /><link rel="stylesheet" href="assets/css/extra.css" />
+</head>
+<body class="admin-body">
+<div id="admin-denied" class="admin-denied" hidden>
+  <img src="assets/images/logo.svg" width="64" height="64" alt="" />
+  <h1>Akses khusus admin</h1><p>Masuk dengan akun admin untuk membuka halaman ini.</p>
+  <a class="btn btn-primary" href="login.html?next=admin.html">Masuk</a>
+</div>
+<div id="admin-app" class="admin-layout" hidden>
+  <aside class="admin-side">
+    <a href="index.html" class="admin-brand"><img src="assets/images/logo.svg" width="38" height="38" alt="" /><span>DAPURIN<small>Panel Admin</small></span></a>
+    <nav class="admin-nav">
+      <button class="is-active" data-view="ringkasan">Ringkasan</button>
+      <button data-view="pesanan">Pesanan</button>
+      <button data-view="stok">Stok Produk</button>
+      <button data-view="area">Area Jangkauan</button>
+      <button data-view="ulasan">Ulasan</button>
+    </nav>
+    <div class="admin-side-foot"><a href="index.html">← Lihat toko</a><button type="button" class="js-logout">Keluar</button></div>
+  </aside>
+  <main class="admin-main"><h1 id="admin-title">Ringkasan</h1><div id="admin-content"></div></main>
+</div>
+<script src="assets/js/config.js"></script><script src="assets/js/data.js"></script><script src="assets/js/store.js"></script><script src="assets/js/main.js"></script><script src="assets/js/admin.js"></script>
+</body></html>

@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="DAPURIN - Satu Tempat, Banyak Pilihan Rasa. E-commerce kuliner modern dengan produk unggulan Nasi Bakar, Rice Bowl, Menu Ayam, Camilan, dan Minuman segar."
+    />
+    <title>DAPURIN — Satu Tempat, Banyak Pilihan Rasa</title>
+
+    <!-- Google Fonts: Poppins & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheet Utama -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/extra.css" />
+  </head>
+  <body>
+    <!-- =======================================================
+         NAVBAR
+         ======================================================= -->
+    <header class="site-header">
+      <div class="container navbar">
+        <a href="index.html" class="brand" aria-label="DAPURIN - Beranda">
+          <img class="brand-logo" src="assets/images/logo.svg" alt="" width="42" height="42" />
+          <span class="brand-text">
+            DAPURIN
+            <small>Kuliner Nusantara Modern</small>
+          </span>
+        </a>
+
+        <nav class="nav-links" id="site-nav" aria-label="Navigasi Utama">
+          <a href="index.html">Beranda</a>
+          <a href="menu.html">Menu</a>
+          <a href="about.html">Tentang Kami</a>
+          <a href="contact.html">Kontak</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="cart.html" class="cart-link" aria-label="Keranjang belanja">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="9" cy="21" r="1"></circle>
+              <circle cx="20" cy="21" r="1"></circle>
+              <path
+                d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"
+              ></path>
+            </svg>
+            <span class="cart-count js-cart-count">0</span>
+          </a>
+
+          <a href="menu.html" class="btn btn-primary btn-sm nav-order">
+            Pesan Sekarang
+          </a>
+
+          <button
+            type="button"
+            class="nav-toggle"
+            aria-label="Buka navigasi menu"
+            aria-controls="site-nav"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- =======================================================
+           HERO SECTION
+           ======================================================= -->
+      <section class="hero" aria-label="Sorotan Utama">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow">Produk Unggulan DAPURIN</span>
+            <h1>
+              Aroma Gurih Daun Pisang, <br />
+              <span class="highlight">Nasi Bakar Juara</span> Tiada Dua.
+            </h1>
+            <p>
+              Nikmati racikan rempah pilihan yang meresap sempurna dalam setiap
+              suapan. DAPURIN menghadirkan menu kuliner rumahan dengan standar
+              kualitas premium—siap diantar langsung ke mejamu.
+            </p>
+
+            <div class="hero-actions">
+              <a href="menu.html" class="btn btn-primary btn-lg">
+                Jelajahi Menu
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </a>
+              <a href="detail.html?id=nasi-bakar-ayam-kemangi" class="btn btn-ghost btn-lg">
+                Lihat Menu Unggulan
+              </a>
+            </div>
+
+            <div class="hero-stats">
+              <div>
+                <strong>100%</strong>
+                <span>Bahan Segar Pilihan</span>
+              </div>
+              <div>
+                <strong>15 Menu</strong>
+                <span>5 Kategori Pilihan</span>
+              </div>
+              <div>
+                <strong>±20-30 Menit</strong>
+                <span>Estimasi Siap Saji</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <div class="hero-photo">
+              <img
+                src="assets/images/hero-nasi-bakar.jpg"
+                alt="Nasi Bakar DAPURIN dibungkus daun pisang dengan bumbu rempah harum"
+                width="640"
+                height="700"
+              />
+            </div>
+
+            <!-- Kartu melayang (floating badge) -->
+            <div class="hero-float hero-float--rating">
+              <span class="star" aria-hidden="true">★</span>
+              <div>
+                <strong>Terlaris Minggu Ini</strong>
+                <span>Nasi Bakar Kemangi</span>
+              </div>
+            </div>
+
+            <div class="hero-float hero-float--product">
+              <img
+                src="assets/images/nasi-bakar-ayam-kemangi.jpg"
+                alt="Miniatur Nasi Bakar"
+                width="44"
+                height="44"
+              />
+              <div>
+                <strong>Paling Banyak Dipesan</strong>
+                <em>Rp 28.000</em>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =======================================================
+           STRIP KEUNGGULAN (USP)
+           ======================================================= -->
+      <section class="section--tight feature-strip" aria-label="Keunggulan DAPURIN">
+        <div class="container">
+          <div class="feature-grid">
+            <div class="feature">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+                </svg>
+              </div>
+              <div>
+                <strong>Rasa Otentik</strong>
+                <span>Resep rempah keluarga tanpa pengawet</span>
+              </div>
+            </div>
+
+            <div class="feature">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+              </div>
+              <div>
+                <strong>Higienis & Halal</strong>
+                <span>Dapur bersih dengan standar kebersihan tinggi</span>
+              </div>
+            </div>
+
+            <div class="feature">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </div>
+              <div>
+                <strong>Dimasak Fresh</strong>
+                <span>Setiap porsi dibuat saat pesanan masuk</span>
+              </div>
+            </div>
+
+            <div class="feature">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <div>
+                <strong>Pesan via WhatsApp</strong>
+                <span>Langsung terhubung dengan admin DAPURIN</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =======================================================
+           KATEGORI PRODUK
+           ======================================================= -->
+      <section class="section" aria-label="Kategori Produk">
+        <div class="container">
+          <div class="section-head section-head--row">
+            <div>
+              <span class="eyebrow">Eksplorasi Rasa</span>
+              <h2>Pilihan Kategori Kuliner</h2>
+              <p>
+                Temukan variasi sajian khas DAPURIN mulai dari makanan berat
+                hingga pelepas dahaga.
+              </p>
+            </div>
+            <a href="menu.html" class="link-arrow">
+              Lihat seluruh katalog
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <div class="category-grid">
+            <a href="menu.html?category=Nasi+Bakar" class="category-card">
+              <div class="category-media">
+                <img
+                  src="assets/images/nasi-bakar-ayam-kemangi.jpg"
+                  alt="Kategori Nasi Bakar"
+                  loading="lazy"
+                />
+              </div>
+              <div class="category-body">
+                <div>
+                  <h3>Nasi Bakar</h3>
+                  <p>Produk Unggulan</p>
+                </div>
+                <span class="category-arrow" aria-hidden="true">→</span>
+              </div>
+            </a>
+
+            <a href="menu.html?category=Rice+Bowl" class="category-card">
+              <div class="category-media">
+                <img
+                  src="assets/images/rice-bowl-teriyaki.jpg"
+                  alt="Kategori Rice Bowl"
+                  loading="lazy"
+                />
+              </div>
+              <div class="category-body">
+                <div>
+                  <h3>Rice Bowl</h3>
+                  <p>Praktis & Lezat</p>
+                </div>
+                <span class="category-arrow" aria-hidden="true">→</span>
+              </div>
+            </a>
+
+            <a href="menu.html?category=Menu+Ayam" class="category-card">
+              <div class="category-media">
+                <img
+                  src="assets/images/ayam-bakar-taliwang.jpg"
+                  alt="Kategori Menu Ayam"
+                  loading="lazy"
+                />
+              </div>
+              <div class="category-body">
+                <div>
+                  <h3>Menu Ayam</h3>
+                  <p>Geprek & Bakar</p>
+                </div>
+                <span class="category-arrow" aria-hidden="true">→</span>
+              </div>
+            </a>
+
+            <a href="menu.html?category=Camilan" class="category-card">
+              <div class="category-media">
+                <img
+                  src="assets/images/pisang-goreng.jpg"
+                  alt="Kategori Camilan"
+                  loading="lazy"
+                />
+              </div>
+              <div class="category-body">
+                <div>
+                  <h3>Camilan</h3>
+                  <p>Teman Santai</p>
+                </div>
+                <span class="category-arrow" aria-hidden="true">→</span>
+              </div>
+            </a>
+
+            <a href="menu.html?category=Minuman" class="category-card">
+              <div class="category-media">
+                <img
+                  src="assets/images/es-teh.jpg"
+                  alt="Kategori Minuman"
+                  loading="lazy"
+                />
+              </div>
+              <div class="category-body">
+                <div>
+                  <h3>Minuman</h3>
+                  <p>Segar & Dingin</p>
+                </div>
+                <span class="category-arrow" aria-hidden="true">→</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- =======================================================
+           PRODUK UNGGULAN (FEATURED)
+           ======================================================= -->
+      <section class="section section--white" aria-label="Produk Unggulan">
+        <div class="container">
+          <div class="section-head section-head--row">
+            <div>
+              <span class="eyebrow">Rekomendasi Chef</span>
+              <h2>Produk Unggulan Pilihan</h2>
+              <p>
+                Koleksi menu paling direkomendasikan dengan resep rahasia yang
+                selalu membuat pelanggan rindu.
+              </p>
+            </div>
+            <a href="menu.html" class="btn btn-ghost btn-sm">
+              Semua Menu
+            </a>
+          </div>
+
+          <div class="product-grid" id="featured-products">
+            <!-- Diisi secara dinamis oleh JavaScript -->
+          </div>
+        </div>
+      </section>
+
+      <!-- =======================================================
+           BANNER PROMO SPESIAL
+           ======================================================= -->
+      <section class="section" aria-label="Promo Hari Ini">
+        <div class="container">
+          <div class="promo">
+            <div class="promo-copy">
+              <span class="pill">Promo Hemat Minggu Ini</span>
+              <h2>Paket Komplit Kenyang: Nasi Bakar + Es Teh Segar</h2>
+              <p>
+                Hemat hingga 15% setiap pembelian paket Nasi Bakar Ayam Kemangi
+                bersama minuman favorit pilihanmu. Penawaran terbatas!
+              </p>
+
+              <ul class="promo-list">
+                <li>Nasi Bakar Ayam Kemangi</li>
+                <li>Es Teh Manis Dingin</li>
+                <li>Sambal & Lalapan Ekstra</li>
+              </ul>
+
+              <a href="menu.html" class="btn btn-primary btn-lg">
+                Pesan Paket Promo
+              </a>
+            </div>
+
+            <div class="promo-media">
+              <img
+                src="assets/images/nasi-bakar-ayam-kemangi.jpg"
+                alt="Paket Promo Nasi Bakar DAPURIN"
+                loading="lazy"
+              />
+            </div>
+            <div class="promo-price">
+              <span>Hanya</span>
+              <strong>Rp 25.000</strong>
+              <small>dari ~Rp 32.000~</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =======================================================
+           BEST SELLER
+           ======================================================= -->
+      <section class="section section--white" aria-label="Menu Best Seller">
+        <div class="container">
+          <div class="section-head section-head--row">
+            <div>
+              <span class="eyebrow">Favorit Pelanggan</span>
+              <h2>Menu Best Seller</h2>
+              <p>
+                Deretan sajian yang paling sering dipesan dan mendapat ulasan
+                terbaik setiap harinya.
+              </p>
+            </div>
+            <a href="menu.html" class="link-arrow">
+              Lihat peringkat lengkap
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <div class="product-grid" id="bestseller-products">
+            <!-- Diisi secara dinamis oleh JavaScript -->
+          </div>
+        </div>
+      </section>
+
+      <!-- =======================================================
+           CONTOH ULASAN PELANGGAN
+           ======================================================= -->
+      <section class="section" aria-label="Ulasan Contoh Pelanggan">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">Simulasi Ulasan</span>
+            <h2>Apa Kata Para Penikmat Kuliner</h2>
+            <p>
+              Ilustrasi kesan rasa dan pengalaman memesan hidangan DAPURIN
+              untuk kebutuhan makan siang, kerja kelompok, hingga kumpul keluarga.
+            </p>
+          </div>
+
+          <div class="testimonial-grid">
+            <div class="testimonial">
+              <div class="stars" aria-label="5 bintang">★★★★★</div>
+              <blockquote>
+                "Nasi Bakar Ayam Kemangi-nya beneran harum banget, bumbunya
+                meresap sampai ke butiran nasinya. Porsi pas dan packaging sangat
+                rapi!"
+              </blockquote>
+              <div class="testimonial-author">
+                <div class="avatar" aria-hidden="true">AN</div>
+                <div>
+                  <strong>Anisa Nurul</strong>
+                  <span>Mahasiswi • Ulasan Simulasi</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial">
+              <div class="stars" aria-label="5 bintang">★★★★★</div>
+              <blockquote>
+                "Rice Bowl Chicken Teriyaki buat makan siang kantor jadi
+                langganan divisi kami. Pesan via WhatsApp langsung cepat dibalas
+                dan pesanan datang hangat."
+              </blockquote>
+              <div class="testimonial-author">
+                <div class="avatar" aria-hidden="true">BP</div>
+                <div>
+                  <strong>Budi Prasetyo</strong>
+                  <span>Karyawan • Ulasan Simulasi</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial">
+              <div class="stars" aria-label="5 bintang">★★★★★</div>
+              <blockquote>
+                "Pisang Goreng Madu sama Es Kopi Susu Aren-nya cocok banget buat
+                camilan sore. Rasa manisnya pas, nggak bikin enek. Pasti reorder!"
+              </blockquote>
+              <div class="testimonial-author">
+                <div class="avatar" aria-hidden="true">CS</div>
+                <div>
+                  <strong>Citra Safitri</strong>
+                  <span>Penikmat Kuliner • Ulasan Simulasi</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =======================================================
+           CALL TO ACTION (CTA)
+           ======================================================= -->
+      <section class="section section--beige" aria-label="Ajakan Bertindak">
+        <div class="container">
+          <div class="cta-band">
+            <div>
+              <span class="eyebrow">Mulai Pesan</span>
+              <h2>Lapar? Biar DAPURIN yang Siapkan.</h2>
+              <p>
+                Pilih menu favoritmu, tambahkan ke keranjang, dan kirimkan
+                pesanan via WhatsApp dalam hitungan menit.
+              </p>
+            </div>
+            <div class="hero-actions">
+              <a href="menu.html" class="btn btn-primary btn-lg">
+                Buka Menu Sekarang
+              </a>
+              <a href="contact.html" class="btn btn-ghost btn-lg">
+                Hubungi Kami
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =======================================================
+         FOOTER
+         ======================================================= -->
+    <footer class="site-footer">
+      <div class="container footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand" aria-label="DAPURIN - Beranda">
+            <img class="brand-logo" src="assets/images/logo.svg" alt="" width="42" height="42" />
+            <span class="brand-text">
+              DAPURIN
+              <small>Satu Tempat, Banyak Pilihan Rasa</small>
+            </span>
+          </a>
+          <p>
+            E-commerce kuliner modern dengan spesialisasi Nasi Bakar wangi
+            rempah, Rice Bowl praktis, dan minuman segar rumahan.
+          </p>
+          <div class="footer-social" aria-label="Media Sosial">
+            <a href="https://www.instagram.com/dapurin2026/" target="_blank" rel="noopener noreferrer" aria-label="Instagram DAPURIN">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok DAPURIN">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+              </svg>
+            </a>
+            <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp DAPURIN">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Kategori</h4>
+          <ul>
+            <li><a href="menu.html?category=Nasi+Bakar">Nasi Bakar (Unggulan)</a></li>
+            <li><a href="menu.html?category=Rice+Bowl">Rice Bowl</a></li>
+            <li><a href="menu.html?category=Menu+Ayam">Menu Ayam</a></li>
+            <li><a href="menu.html?category=Camilan">Camilan</a></li>
+            <li><a href="menu.html?category=Minuman">Minuman Segar</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="menu.html">Katalog Menu</a></li>
+            <li><a href="cart.html">Keranjang Belanja</a></li>
+            <li><a href="checkout.html">Checkout Pesanan</a></li>
+            <li><a href="about.html">Tentang DAPURIN</a></li>
+            <li><a href="contact.html">Kontak & Lokasi</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Kontak & Outlet</h4>
+          <address>
+            <p><strong>DAPURIN Kitchen</strong><br />Jl. Raya Muchtar No. 94, Sawangan, Kota Depok, Jawa Barat 16517</p>
+            <p>Buka setiap hari:<br />09.00 - 21.00 WIB</p>
+            <p>WhatsApp: <a href="https://wa.me/6281234567890">+62 812-3456-7890</a></p>
+          </address>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>© <span class="js-year">2026</span> DAPURIN. Hak cipta dilindungi undang-undang.</p>
+      </div>
+    </footer>
+
+    <!-- Script Data & Inti -->
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/store.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/home.js"></script>
+  </body>
+</html>
