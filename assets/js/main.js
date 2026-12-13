@@ -13,7 +13,17 @@
 // Wajib login terlebih dahulu sebelum mengakses halaman & melihat menu atas
 (function wajibLogin() {
   const halamanSekarang = window.location.pathname.split("/").pop() || "index.html";
-  const halamanBebas = ["login.html", "admin.html"];
+  const halamanBebas = ["login.html", "login", "admin.html", "admin"];
+
+  // Bersihkan tampilan URL saat berada di halaman login agar tetap "/"
+  if (halamanSekarang === "login.html" || halamanSekarang === "login") {
+    const params = new URLSearchParams(window.location.search);
+    const nextTarget = params.get("next");
+    if (!nextTarget || nextTarget === "index.html") {
+      window.history.replaceState(null, "", "./");
+    }
+    return;
+  }
 
   let sudahLogin = false;
   if (window.Store) {
@@ -37,7 +47,7 @@
   }
 
   if (!halamanBebas.includes(halamanSekarang) && !sudahLogin) {
-    window.location.replace("login.html?next=" + encodeURIComponent(halamanSekarang));
+    window.location.replace("login.html");
   }
 })();
 // Kunci penyimpanan di browser
